@@ -1,0 +1,20 @@
+{
+  "profile_name": "mock_edge_w4",
+  "device_name": "Simulated-Edge-NPU-24GB",
+  "quantization": "W4-g128",
+  "memory_budget_mb": 20480.0,
+  "max_temp_c": 82.0,
+  "max_clock_drop_pct": 8.0,
+  "cooldown_s": 0.05,
+  "warmup_runs": 1,
+  "ab_repeats": 3,
+  "eval_timeout_s": 30,
+  "commands": {
+    "unit_test": "",
+    "operator_numeric": "",
+    "e2e_generation": "",
+    "benchmark": "",
+    "telemetry": ""
+  },
+  "notes": "Offline mock edge profile for end-to-end verification of Edge Runner feedback gates."
+}

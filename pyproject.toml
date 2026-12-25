@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "infinirsi-agent"
+version = "0.1.0"
+description = "Cloud-Edge autonomous inference engine evolution agent for InfiniLM and Qwen3.8-27B (W4)"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0",
+    "ruff>=0.6",
+]
+
+[project.scripts]
+infinirsi-agent = "infinirsi_agent.cli:main"
+infinirsi-edge = "infinirsi_agent.edge.runner_server:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

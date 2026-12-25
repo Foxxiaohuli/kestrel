@@ -1,0 +1,45 @@
+{
+  "run_name": "infinilm_qwen3_8_27b_edge_w4",
+  "target_repo_path": "C:/myProgram/InfiniLM",
+  "program_prompt_path": "prompts/program.md",
+  "system_prompt_path": "prompts/system_prompt.md",
+  "runs_dir": "runs",
+  "llm": {
+    "base_url": "http://127.0.0.1:8000/v1",
+    "model": "Qwen3.8-27B",
+    "api_key": "EMPTY",
+    "tool_mode": "native_tools",
+    "tool_call_parser": "qwen3_coder",
+    "temperature": 0.2,
+    "max_tokens": 2048,
+    "timeout_s": 180,
+    "max_retries": 3,
+    "retry_backoff_s": 1.5,
+    "parallel_tool_calls": false,
+    "reasoning_effort": null
+  },
+  "build": {
+    "command": "echo Configure cloud cross-compile build command before real run",
+    "cwd": "C:/myProgram/InfiniLM",
+    "timeout_s": 600,
+    "max_build_retries": 2,
+    "artifact_paths": []
+  },
+  "edge_profile_path": "configs/profiles/edge_w4_template.json",
+  "edge_runner_url": "http://127.0.0.1:8090",
+  "evaluation": {
+    "min_improvement_pct": 1.0,
+    "primary_metric": "tpot_ms",
+    "max_peak_memory_mb": 18432.0,
+    "require_zero_accuracy_regressions": true,
+    "max_thermal_retries": 2,
+    "max_allowed_clock_drop_pct": 8.0,
+    "max_allowed_temp_c": 85.0
+  },
+  "evolution": {
+    "max_iterations": 10,
+    "max_steps_per_hypothesis": 8,
+    "max_archive_lessons": 8,
+    "target_files_hint": []
+  }
+}

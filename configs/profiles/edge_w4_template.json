@@ -1,0 +1,20 @@
+{
+  "profile_name": "edge_w4_template",
+  "device_name": "TBD_EDGE_DEVICE_FROM_ORGANIZER",
+  "quantization": "W4_TBD",
+  "memory_budget_mb": 18432.0,
+  "max_temp_c": 85.0,
+  "max_clock_drop_pct": 8.0,
+  "cooldown_s": 10.0,
+  "warmup_runs": 2,
+  "ab_repeats": 5,
+  "eval_timeout_s": 300,
+  "commands": {
+    "unit_test": "echo TODO: bind edge unit test command",
+    "operator_numeric": "echo TODO: bind W4 operator numeric parity command",
+    "e2e_generation": "echo TODO: bind Qwen3.8-27B W4 short/long context check command",
+    "benchmark": "echo TODO: bind interleaved A/B benchmark command outputting JSON metrics",
+    "telemetry": "echo TODO: bind edge temperature/clock JSON command"
+  },
+  "notes": "Plug-in template awaiting final edge device hardware and W4 quantization format from competition organizers."
+}
